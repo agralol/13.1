@@ -40,7 +40,7 @@ MySQL (5.0.51a),
 PostgreSQL (8.3.0), 
 Tomcat (8080).
 
-Какие уязвимости были обнаружены?
+Какие уязвимости были обнаружены?  
 [VSFTPD 2.3.4 Backdoor](https://www.exploit-db.com/exploits/17491?spm=a2ty_o01.29997173.0.0.1c5a55fbHrCVpd 'VSFTPD 2.3.4 Backdoor')  
 
 [Samba 3.0.20 Username Map Script](https://www.exploit-db.com/exploits/16321?spm=a2ty_o01.29997173.0.0.1c5a55fbHrCVpd 'Samba 3.0.20 Username Map Script')  
