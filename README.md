@@ -41,9 +41,11 @@ PostgreSQL (8.3.0),
 Tomcat (8080).
 
 Какие уязвимости были обнаружены?
-[VSFTPD 2.3.4 Backdoor](https://www.exploit-db.com/exploits/17491?spm=a2ty_o01.29997173.0.0.1c5a55fbHrCVpd 'VSFTPD 2.3.4 Backdoor')
-[Samba 3.0.20 Username Map Script](https://www.exploit-db.com/exploits/16321?spm=a2ty_o01.29997173.0.0.1c5a55fbHrCVpd 'Samba 3.0.20 Username Map Script')
-[MySQL UDF Dynamic Library](https://www.exploit-db.com/exploits/1518?spm=a2ty_o01.29997173.0.0.1c5a55fbHrCVpd "MySQL UDF Dynamic Library")
+[VSFTPD 2.3.4 Backdoor](https://www.exploit-db.com/exploits/17491?spm=a2ty_o01.29997173.0.0.1c5a55fbHrCVpd 'VSFTPD 2.3.4 Backdoor')  
+
+[Samba 3.0.20 Username Map Script](https://www.exploit-db.com/exploits/16321?spm=a2ty_o01.29997173.0.0.1c5a55fbHrCVpd 'Samba 3.0.20 Username Map Script')  
+
+[MySQL UDF Dynamic Library](https://www.exploit-db.com/exploits/1518?spm=a2ty_o01.29997173.0.0.1c5a55fbHrCVpd "MySQL UDF Dynamic Library")  
 
 ## Задание 2
 Проведите сканирование Metasploitable в режимах SYN, FIN, Xmas, UDP.
